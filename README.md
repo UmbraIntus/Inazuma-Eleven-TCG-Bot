@@ -2,7 +2,7 @@
 
 **A football card-collecting game played on Discord, with real-time tactical matches rendered in the browser.**
 
-Players collect cards, build squads, trade on a player-driven market and then play each other in a turn-based match engine - passing, dribbling, special moves, penalties — over a live WebSocket connection. Everything around the match (economy, packs, market, ranking, tournaments, campaign) is driven by Discord slash commands.
+Players collect cards, build squads, trade on a player-driven market and then play each other in a turn-based match engine - passing, dribbling, special moves, penalties - over a live WebSocket connection. Everything around the match (economy, packs, market, ranking, tournaments, campaign) is driven by Discord slash commands.
 
 🇵🇱 [Polska wersja tego dokumentu →](README.pl.md)
 
@@ -35,8 +35,8 @@ Players collect cards, build squads, trade on a player-driven market and then pl
 
 A live, multiplayer game running on a Discord server, built and maintained solo over several months. It is deliberately split into two products that share one rulebook:
 
-1. **A Discord bot** — 27 command modules covering the whole meta-game: earning currency, opening packs, building a squad, trading cards, climbing the ELO ladder, running multi-phase tournaments, levelling a custom player.
-2. **A real-time match server** — a FastAPI + WebSocket application serving a single-file JavaScript client. Two players open a link, see the same pitch, and play a turn-based tactical match: 11 v 11, positional movement, elemental match-ups, stamina, technique points, special moves, chained combos, goalkeeper duels, fouls and penalty kicks.
+1. **A Discord bot** - 27 command modules covering the whole meta-game: earning currency, opening packs, building a squad, trading cards, climbing the ELO ladder, running multi-phase tournaments, levelling a custom player.
+2. **A real-time match server** - a FastAPI + WebSocket application serving a single-file JavaScript client. Two players open a link, see the same pitch, and play a turn-based tactical match: 11 v 11, positional movement, elemental match-ups, stamina, technique points, special moves, chained combos, goalkeeper duels, fouls and penalty kicks.
 
 The interesting part, from an engineering point of view, is not the feature count — it's that a game with this many interacting systems stays testable. The rules live in one place, the AI opponent uses the *same* resolver functions a human click uses, and balance changes are accepted or rejected on measured evidence rather than intuition.
 
